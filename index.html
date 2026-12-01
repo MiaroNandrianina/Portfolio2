@@ -57,12 +57,16 @@
                     <div data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
                         <h1 class="text-4xl font-bold md:text-6xl titre">Bonjour!</h1>
                         <p class="py-6 text-lg titre">
-                            Je suis développeur front-end junior passionnée par la création <br> d'interface
-                            utilisateur interactives et esthétique et possède également des compétences côté back-end.
+                            Je suis développeur web full-stack (ReactJS / Symfony),
+                            doté de solides compétences en intégration moderne (HTML/CSS, Tailwind CSS) et en
+                            développement
+                            d’applications web incluant la gestion d’API, de bases de données et de systèmes
+                            d’authentification.
                         </p>
 
                         <div class="flex items-center gap-4 bgIcone">
-                            <a href=""><img src="public/image/github.png" alt="" class="w-8 h-8 "></a>
+                            <a href="https://github.com/MiaroNandrianina"><img src="public/image/github.png" alt=""
+                                    class="w-8 h-8 "></a>
                             <a href=""><img src="public/image/gmail.png" alt="" class="w-8 h-8 "></a>
                             <a href=""><img src="public/image/netlify.png" alt="" class="w-8 h-8 "></a>
                         </div>
@@ -72,7 +76,7 @@
                     <div data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine">
                         <div class="ring-slate-950 ring-offset-base-100 rounded-full ring-2 ring-offset-4">
                             <img src="public/image/IMG_20230429_073006.JPG"
-                                class=" shadow-2xl rounded-full w-95 h-95 object-cover " />
+                                class=" shadow-2xl rounded-full   object-cover " />
                         </div>
                     </div>
                 </div>
@@ -347,8 +351,6 @@
         <section class="px-16 py-4 bg-[#0F172A] w-full" id="Project">
             <div>
                 <h2 class="text-4xl text-white font-poppins py-2">Projet</h2>
-                <h3 class="text-2xl text-white"><b>Nb:</b>les exercices sont encore statiques, mais ils sont en phase
-                    d'apprentissage</h3>
             </div>
 
             <div class="py-8 flex justify-between flex-col gap-4 md:flex-row">
@@ -413,15 +415,15 @@
 
                 <div class="flex-1 card bg-[#838383] backdrop-blur-[10px] bg-white/20 shadow-sm" data-aos="zoom-out">
                     <div class="card-body">
-                        <h4 class="card-title  text-3xl text-lime-500">Intégration avec tailwind css</h4>
+                        <h4 class="card-title  text-3xl text-lime-500">Projet Web - Début de formation</h4>
                         <p class="text-lg text-white">
-                            Ce exercice s’agit d’un projet de site web réalisé en HTML5 ET tailwindcss.
-                            Le site est entièrement responsive, C’est-à-dire qu’il s’adapte parfaitement à tous les
-                            types d’écrans.
+                            Premier projet web réalisé en début de ma formation (avec présentation),
+                            structuré en Back-end et Front-end (affichage de produits, paiement, etc).
+                            Code source disponible sur GitHub.
                         </p>
                         <div class="card-actions justify-end">
-                            <button class="btn btn-primary"><a href="https://promptsfigma26.netlify.app"
-                                    target="_blank">Voir</a></button>
+                            <button class="btn btn-primary"><a href="https://github.com/MiaroNandrianina/projet"
+                                    target="_blank">Voir Sur Github</a></button>
                         </div>
                     </div>
                 </div>
@@ -583,7 +585,8 @@
 
 
                         <div class="flex items-center gap-4">
-                            <a href=""><img src="public/image/github.png" alt="" class="w-8 h-8"></a>
+                            <a href="https://github.com/MiaroNandrianina"><img src="public/image/github.png" alt=""
+                                    class="w-8 h-8"></a>
                             <a href=""><img src="public/image/gmail.png" alt="" class="w-8 h-8"></a>
                             <a href=""><img src="public/image/netlify.png" alt="" class="w-8 h-8"></a>
                         </div>
@@ -591,28 +594,28 @@
 
                     <div class="flex-1 card bg-[#0F172A] w-full shrink-0 shadow-2xl" data-aos="fade-left">
                         <div class="card-body">
-                            <form action="">
+                            <form action="https://formspree.io/f/xzerlqzd" method="POST">
                                 <fieldset class="fieldset">
-                                    <label for="" class="label text-white">Nom</label>
+                                    <label for="name" class="label text-white">Nom</label>
                                     <input type="text" placeholder="Nom" id="name" required
                                         class="input w-full mb-8 p-6 bg-[#1e293b] shadow-xl/30 border-white text-white">
 
-                                    <label class="label  text-white">Email</label>
+                                    <label for="email" class="label  text-white">Email</label>
                                     <input type="email"
                                         class="input w-full mb-8 p-6  bg-[#1e293b] shadow-xl/30 border-white text-white"
-                                        placeholder="Email" id="email" required />
+                                        placeholder="Email" id="email" name="email" required />
 
-                                    <label for="" class="label  text-white">sujet</label>
+                                    <label for="subject" class="label  text-white">sujet</label>
                                     <input type="text" id="subject" name="subject" placeholder="votre sujet" required
                                         class="input w-full mb-8 p-6  bg-[#1e293b] shadow-xl/30 border-white text-white">
 
-                                    <label for="" class="label  text-white">Message</label>
+                                    <label for="message" class="label  text-white">Message</label>
                                     <!-- <textarea name="message" id="message"
                                         class="input w-full mb-8 p-6  bg-[#1e293b] shadow-xl/30 border-white text-white">message</textarea> -->
                                     <textarea
                                         class="textarea input w-full mb-8 p-6  bg-[#1e293b] shadow-xl/30 border-white text-white"
-                                        placeholder="Votre message ici"></textarea>
-                                    <button
+                                        placeholder="Votre message ici" name="message" required></textarea>
+                                    <button type="submit"
                                         class="btn bg-[#383df8] mt-4 p-6 text-2xl text-white rounded-full">Envoyer</button>
                                 </fieldset>
                             </form>
