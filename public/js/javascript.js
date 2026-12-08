@@ -18,7 +18,7 @@ function verificationInput() {
             hero.classList.add("text-white")
             bgIcone.style.background="white"
             bgIcone.style.padding="1rem"
-            bgIcone.style.width="150px"
+            bgIcone.style.width="250px"
             bgIcone.style.borderRadius="1rem"
     
         }else{
